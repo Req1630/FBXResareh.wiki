@@ -6,6 +6,20 @@ h2. 開発環境構築 | Development environment construction.
 
 h3. SDKインストール | Install SDK.
 
+以下のサイトにアクセス  
+https://www.autodesk.com/developer-network/platform-technologies/fbx-sdk-2018-0
+
+赤丸をダウンロード
+<img src="https://github.com/Req1630/FBXResareh/blob/master/fbxTextuer/FBXSDK3.png" alt="FbxSDK" title="FbxSDK">
+
+ダウンロード後 exeファイルを起動  
+`Iaccept`を押して有効にし次に進む      
+<img src="https://github.com/Req1630/FBXResareh/blob/master/fbxTextuer/FBXSDK1.png" alt="FbxSDK" title="FbxSDK">
+
+保存先を決めて(保存先を覚えとく)  
+インストールを始める  
+<img src="https://github.com/Req1630/FBXResareh/blob/master/fbxTextuer/FBXSDK2.png" alt="FbxSDK" title="FbxSDK">  
+
 h3. プロジェクト設定 | Project Settings.
 
 h2. プロジェクト使用方法 | Project Usage.
