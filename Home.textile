@@ -14,7 +14,7 @@ h3. SDKインストール | Install SDK.
 <img src="https://github.com/Req1630/FBXResareh/blob/master/fbxTextuer/FBXSDK3.png" alt="FbxSDK" title="FbxSDK">
 
 ダウンロード後 exeファイルを起動  
-@Iaccept@を押して有効にし次に進む      
+@I accept@を押して有効にし次に進む      
 <img src="https://github.com/Req1630/FBXResareh/blob/master/fbxTextuer/FBXSDK1.png" alt="FbxSDK" title="FbxSDK">
 
 保存先を決めて(保存先を覚えとく)  
