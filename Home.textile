@@ -31,8 +31,7 @@ h3. プロジェクト設定 | Project Settings.
 # ライブラリディレクトリを修正
 @インストールディレクトリ\FBX SDK\2018.0\lib\vs2015\x86@ に設定
 別のものをインストールしている場合それぞれのパスを設定
-<img src="https://github.com/Req1630/FBXResareh/blob/master/fbxTextuer/プロパティ1.PNG" alt="FbxSDK" title="FbxSDK">  
-
+<img src="https://user-images.githubusercontent.com/46211472/208303216-d13e511c-9473-475b-8e7a-e5b5c81a6159.png" alt="FbxSDK" title="FbxSDK">  
 
 h2. プロジェクト使用方法 | Project Usage.
 
